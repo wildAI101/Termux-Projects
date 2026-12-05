@@ -1,0 +1,8 @@
+{
+  "appId": "com.wildai101.tetris",
+  "appName": "Tetris",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
